@@ -1,0 +1,29 @@
+
+{
+  "data": [
+    {
+      "id": "rs-3204086",
+      "code": "3204086",
+      "name": "RS UMUM DAERAH AL IHSAN PROVINSI JAWA BARAT",
+      "jenis": "RSUM",
+      "hospital_type": "RS_RUJUKAN_PROVINSI",
+      "kelas": null,
+      "ownership": null,
+      "is_blu": 0,
+      "blu_status": null,
+      "province_id": "32",
+      "regency_id": "3204",
+      "lat": -7.0081,
+      "lng": 107.624,
+      "beds_total": 462,
+      "province_name": "JAWA BARAT",
+      "regency_name": "KABUPATEN BANDUNG"
+    }
+  ],
+  "meta": {
+    "total": 1,
+    "page": 1,
+    "per_page": 50,
+    "total_pages": 1
+  }
+}

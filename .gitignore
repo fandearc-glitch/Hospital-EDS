@@ -1,0 +1,32 @@
+
+# File konfigurasi dan rahasia
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# File sementara
+.DS_Store
+Thumbs.db
+
+# Database lokal dan hasil ekspor
+*.db
+*.sqlite
+*.sqlite3
+
+# Folder cache
+.streamlit/cache/
+
+
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml

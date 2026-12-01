@@ -1,0 +1,2 @@
+id,code,name,jenis,hospital_type,kelas,ownership,is_blu,blu_status,province_id,regency_id,lat,lng,beds_total,province_name,regency_name
+rs-3204086,3204086,RS UMUM DAERAH AL IHSAN PROVINSI JAWA BARAT,RSUM,RS_RUJUKAN_PROVINSI,,,0,,32,3204,-7.0081,107.624,462,JAWA BARAT,KABUPATEN BANDUNG

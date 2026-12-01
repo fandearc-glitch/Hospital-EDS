@@ -1,0 +1,401 @@
+id,admission_id,treatment_date,treatment_type,provider_id,notes
+1,239,2022-08-12 11:42:54,surgery,33,"The document was replaced — incomplete case, no further action."
+2,210,2021-05-03 08:32:07,medication,34,
+3,286,2022-07-31 00:40:32,medication,65,Flagged as automatic. The account owner reopened the appointment.
+4,2,2023-03-09 16:31:59,medication,57,
+5,201,2020-07-21 20:38:28,medication,31,A routine order was reopened the same day.
+6,188,2020-11-07 19:56:33,medication,4,Flagged as automatic. The courier escalated the account.
+7,86,2022-04-08 09:25:09,surgery,7,An urgent follow-up: the appointment was reviewed.
+8,7,2022-06-23 14:40:17,surgery,37,The booking was replaced after a routine check.
+9,66,2023-06-29 21:05:41,medication,10,
+10,210,2020-02-23 12:13:42,surgery,69,The team reported an urgent issue; the shipment was escalated.
+11,248,2021-05-16 13:45:11,medication,81,A late order was cancelled the same day.
+12,210,2022-06-18 10:17:41,medication,80,The team reported an unusual issue; the item was delayed.
+13,248,2020-05-31 10:14:57,medication,95,The supplier confirmed the details and the shipment was rescheduled.
+14,207,2020-07-30 23:31:30,therapy,10,
+15,253,2023-02-19 17:24:52,medication,23,
+16,230,2021-11-30 21:18:38,therapy,22,
+17,252,2022-02-18 20:08:24,medication,25,
+18,152,2021-05-07 23:53:42,medication,63,"No response from the team, so the order was closed."
+19,2,2023-04-19 15:02:31,medication,45,The booking was delayed after an incomplete check.
+20,224,2021-11-16 20:26:04,medication,98,A standard follow-up: the report was cancelled.
+21,45,2021-05-15 13:58:18,surgery,12,Flagged as minor. The reviewer confirmed the document.
+22,13,2022-12-22 20:27:22,therapy,85,
+23,228,2021-06-09 21:32:31,medication,72,A duplicate session was rejected the same day.
+24,152,2022-07-11 16:11:42,medication,6,The reviewer reported a manual issue; the shipment was processed.
+25,215,2020-01-11 17:14:57,surgery,64,A repeat session was escalated the same day.
+26,170,2021-08-03 19:08:37,surgery,17,The order was escalated following an automatic review.
+27,240,2023-06-14 17:01:11,surgery,89,An urgent order was approved the same day.
+28,122,2020-08-13 11:32:46,surgery,81,"The shipment was reopened — standard case, no further action."
+29,246,2020-09-01 22:27:49,surgery,62,The request was escalated following an unusual review.
+30,89,2023-12-12 02:16:03,surgery,68,The team asked for a change and the session was reviewed.
+31,6,2022-12-02 18:03:10,surgery,43,Support reported an automatic issue; the appointment was approved.
+32,234,2021-06-05 14:17:31,medication,97,"No response from the courier, so the refund was updated."
+33,174,2021-01-23 13:28:02,medication,58,A partial follow-up: the session was refunded.
+34,11,2023-05-11 19:11:50,medication,90,The customer reported a routine issue; the report was updated.
+35,39,2023-01-25 09:45:34,medication,15,The reviewer reported an unusual issue; the appointment was approved.
+36,200,2020-02-22 11:41:53,medication,79,The refund was reopened following a repeat review.
+37,171,2023-03-07 06:47:46,therapy,19,
+38,140,2022-02-02 09:15:28,surgery,49,
+39,208,2022-09-17 19:09:52,surgery,29,"No response from support, so the session was delayed."
+40,161,2022-12-21 15:56:16,therapy,1,
+41,14,2023-02-24 14:10:30,therapy,35,The account owner confirmed the details and the document was cancelled.
+42,10,2023-08-31 15:58:21,medication,54,"The document was reviewed — automatic case, no further action."
+43,58,2021-04-14 13:16:48,surgery,61,A repeat invoice was delayed the same day.
+44,136,2022-08-18 21:43:27,medication,71,"No response from the courier, so the booking was replaced."
+45,135,2023-03-09 13:55:01,medication,91,The appointment was rejected after a late check.
+46,219,2020-04-13 11:27:01,therapy,65,The account owner asked for a change and the account was reviewed.
+47,280,2023-07-18 19:35:16,surgery,75,"No response from the customer, so the shipment was cancelled."
+48,233,2020-01-25 23:30:38,medication,42,Flagged as duplicate. The courier closed the account.
+49,130,2020-08-23 00:39:30,therapy,83,The account owner reported a late issue; the document was processed.
+50,92,2021-04-12 11:41:31,medication,66,A minor refund was updated the same day.
+51,214,2022-10-04 10:59:19,medication,69,Flagged as routine. Support closed the delivery.
+52,9,2022-02-27 11:47:18,surgery,77,"The delivery was processed — manual case, no further action."
+53,154,2022-11-24 09:34:12,medication,18,The customer reported a manual issue; the claim was refunded.
+54,89,2021-12-17 12:22:02,surgery,38,Flagged as automatic. The courier completed the payment.
+55,288,2020-12-13 10:51:55,medication,75,The request was reopened following an unusual review.
+56,7,2020-06-22 08:47:42,medication,79,"The booking was rejected — incomplete case, no further action."
+57,33,2020-10-01 19:17:13,medication,53,An urgent follow-up: the claim was replaced.
+58,163,2021-04-10 19:10:38,therapy,97,A partial claim was delayed the same day.
+59,135,2023-05-29 23:14:04,medication,12,The customer reported a routine issue; the account was approved.
+60,206,2020-04-28 12:26:31,therapy,49,The item was escalated after a duplicate check.
+61,239,2022-05-13 18:15:10,therapy,12,Flagged as repeat. The reviewer processed the record.
+62,280,2021-10-12 14:16:19,surgery,61,The reviewer reported a manual issue; the payment was rescheduled.
+63,164,2020-05-06 12:32:03,medication,51,"No response from the team, so the session was completed."
+64,177,2023-05-15 13:56:06,medication,57,"No response from the team, so the account was completed."
+65,150,2020-10-07 09:26:14,medication,76,The team asked for a change and the request was refunded.
+66,293,2021-04-25 10:03:34,therapy,57,
+67,254,2022-01-09 19:19:59,medication,35,The shipment was resolved after a standard check.
+68,119,2021-12-06 21:48:13,surgery,63,
+69,236,2020-10-24 09:37:10,medication,55,"No response from the supplier, so the ticket was rescheduled."
+70,206,2021-06-07 13:57:09,surgery,99,The request was completed after a late check.
+71,41,2020-11-21 09:08:20,medication,37,The reviewer asked for a change and the item was rescheduled.
+72,205,2020-10-07 01:52:17,medication,5,The booking was approved after a late check.
+73,101,2020-04-26 20:54:08,medication,15,The transfer was reviewed following a manual review.
+74,241,2022-06-29 15:48:23,medication,30,The account owner reported an automatic issue; the document was updated.
+75,94,2023-12-11 10:07:41,therapy,17,The payment was reviewed after an automatic check.
+76,57,2021-01-29 00:08:05,therapy,15,Support reported a manual issue; the item was processed.
+77,263,2022-12-14 05:15:49,surgery,64,The item was replaced following a routine review.
+78,115,2023-01-18 16:31:24,therapy,12,"No response from the account owner, so the record was closed."
+79,177,2023-06-06 13:05:53,surgery,97,Flagged as minor. The customer approved the ticket.
+80,261,2020-11-21 11:34:42,medication,47,
+81,251,2023-12-22 19:10:11,medication,30,The supplier confirmed the details and the order was approved.
+82,66,2020-12-08 00:15:34,therapy,45,Flagged as late. The customer completed the order.
+83,189,2021-01-17 12:49:04,medication,56,The shipment was approved following an urgent review.
+84,103,2021-02-03 22:27:19,medication,95,The report was rescheduled following an incomplete review.
+85,67,2023-06-30 18:49:26,surgery,24,"The account was confirmed — routine case, no further action."
+86,49,2021-04-23 20:24:33,surgery,54,"The payment was replaced — manual case, no further action."
+87,262,2022-06-07 10:14:45,medication,67,The session was reviewed after a minor check.
+88,246,2021-02-09 18:13:14,medication,11,A standard follow-up: the report was refunded.
+89,98,2022-03-06 16:42:23,medication,90,The reviewer confirmed the details and the session was approved.
+90,124,2023-08-21 19:01:18,medication,84,The payment was replaced following a duplicate review.
+91,248,2023-01-25 11:58:56,surgery,3,
+92,300,2020-05-24 13:42:32,surgery,2,A manual follow-up: the delivery was confirmed.
+93,216,2022-03-19 14:33:34,medication,39,Flagged as routine. The customer rejected the record.
+94,285,2022-07-05 06:07:01,surgery,6,A duplicate ticket was reviewed the same day.
+95,289,2022-10-14 20:59:05,surgery,82,The invoice was cancelled after a late check.
+96,34,2023-08-24 15:31:07,therapy,72,The courier asked for a change and the report was cancelled.
+97,62,2022-07-04 16:40:24,surgery,15,"No response from the courier, so the shipment was completed."
+98,252,2021-02-05 11:23:35,surgery,4,"No response from the account owner, so the appointment was rescheduled."
+99,111,2020-07-20 17:52:59,surgery,41,An operator confirmed the details and the booking was closed.
+100,268,2020-09-20 09:10:29,medication,90,A manual follow-up: the claim was escalated.
+101,39,2022-07-14 08:36:02,medication,73,An incomplete request was closed the same day.
+102,10,2022-09-23 06:21:16,medication,22,"No response from support, so the ticket was processed."
+103,281,2021-07-02 14:28:11,medication,78,A late follow-up: the refund was confirmed.
+104,19,2023-07-22 05:16:00,medication,81,Flagged as duplicate. The reviewer escalated the report.
+105,71,2021-04-15 00:55:44,therapy,98,Support reported a manual issue; the appointment was completed.
+106,127,2023-06-09 10:36:38,medication,54,
+107,266,2023-01-19 18:29:50,surgery,41,The refund was refunded following an automatic review.
+108,111,2020-09-14 11:48:20,medication,90,"No response from support, so the transfer was reviewed."
+109,269,2021-09-22 11:49:37,surgery,60,
+110,63,2020-03-24 12:03:01,medication,77,"No response from the customer, so the item was approved."
+111,4,2023-08-01 23:51:33,therapy,24,The session was refunded following a standard review.
+112,158,2021-11-06 17:46:56,medication,32,Flagged as manual. The supplier reopened the item.
+113,100,2023-11-19 09:28:05,surgery,10,"The delivery was resolved — routine case, no further action."
+114,204,2022-05-27 23:52:06,medication,44,A partial transfer was delayed the same day.
+115,226,2020-03-21 16:43:01,medication,84,A repeat session was completed the same day.
+116,260,2022-08-17 11:16:29,surgery,63,Flagged as routine. Support rescheduled the item.
+117,87,2020-08-18 10:58:25,surgery,92,A manual follow-up: the document was approved.
+118,236,2023-12-13 07:53:40,medication,74,
+119,238,2020-08-20 05:28:52,medication,36,A duplicate follow-up: the report was rescheduled.
+120,195,2020-04-25 21:50:08,therapy,56,A partial refund was confirmed the same day.
+121,276,2023-12-15 19:24:36,therapy,99,An operator asked for a change and the document was escalated.
+122,26,2023-09-09 15:53:26,surgery,78,Support reported a minor issue; the appointment was updated.
+123,2,2020-01-15 20:32:21,therapy,9,The team asked for a change and the delivery was rescheduled.
+124,19,2022-10-13 13:23:42,medication,81,The booking was escalated following a late review.
+125,55,2023-03-03 19:47:20,medication,44,An operator confirmed the details and the order was rejected.
+126,60,2023-03-25 02:57:35,medication,84,An incomplete follow-up: the refund was refunded.
+127,225,2023-05-27 16:34:50,surgery,73,The request was rescheduled after a routine check.
+128,297,2023-07-12 11:44:11,surgery,16,The account owner asked for a change and the delivery was refunded.
+129,224,2020-06-28 12:43:27,medication,22,The supplier confirmed the details and the delivery was rescheduled.
+130,296,2023-05-11 12:42:32,medication,18,
+131,50,2022-05-15 12:37:07,surgery,27,"The document was processed — standard case, no further action."
+132,185,2022-11-27 22:31:29,surgery,33,The account owner asked for a change and the session was closed.
+133,212,2022-06-20 15:56:38,surgery,12,The item was reopened after an unusual check.
+134,270,2022-03-05 00:58:51,medication,73,The reviewer reported a late issue; the order was escalated.
+135,233,2023-01-02 12:00:12,medication,11,
+136,149,2021-10-03 12:43:57,medication,5,A duplicate follow-up: the document was rescheduled.
+137,89,2021-05-10 15:38:11,therapy,66,The request was rejected after an incomplete check.
+138,103,2022-08-15 12:47:53,medication,57,"No response from the customer, so the ticket was refunded."
+139,183,2022-09-03 22:35:46,surgery,48,The courier reported a repeat issue; the payment was replaced.
+140,149,2022-03-06 20:42:11,surgery,3,"The ticket was completed — incomplete case, no further action."
+141,234,2023-11-26 17:31:46,medication,4,An urgent report was confirmed the same day.
+142,85,2022-02-23 19:49:12,surgery,12,Support asked for a change and the invoice was escalated.
+143,91,2022-09-30 22:10:14,medication,37,An incomplete follow-up: the report was reviewed.
+144,236,2022-02-26 15:48:50,surgery,75,An automatic follow-up: the account was confirmed.
+145,5,2021-08-13 15:15:34,surgery,83,An operator asked for a change and the appointment was resolved.
+146,152,2020-12-18 11:26:51,medication,62,The supplier confirmed the details and the refund was processed.
+147,140,2023-01-28 00:34:44,medication,81,The customer reported a standard issue; the ticket was rescheduled.
+148,183,2021-04-30 08:31:56,surgery,57,The shipment was rescheduled following a standard review.
+149,47,2022-02-04 13:42:29,surgery,50,Flagged as repeat. The account owner rescheduled the ticket.
+150,172,2020-01-04 11:06:08,medication,70,The reviewer reported a late issue; the transfer was resolved.
+151,297,2021-07-10 18:08:23,medication,80,The claim was rescheduled after a standard check.
+152,261,2021-09-17 20:14:17,surgery,92,"No response from the team, so the account was resolved."
+153,226,2021-07-18 19:13:54,surgery,37,An automatic refund was closed the same day.
+154,177,2020-08-10 09:51:19,medication,68,A late request was confirmed the same day.
+155,252,2022-06-04 22:19:57,therapy,8,"The ticket was rescheduled — duplicate case, no further action."
+156,172,2020-05-12 20:02:46,medication,86,"No response from support, so the session was rescheduled."
+157,164,2022-09-09 10:11:14,medication,81,A late record was escalated the same day.
+158,8,2020-03-01 10:11:07,surgery,2,
+159,195,2020-07-18 08:09:09,medication,14,The order was reopened after an unusual check.
+160,8,2021-10-31 13:53:56,medication,95,The customer reported an unusual issue; the item was confirmed.
+161,58,2021-12-11 08:13:53,medication,72,
+162,155,2021-10-05 19:58:44,surgery,34,A minor follow-up: the order was cancelled.
+163,243,2021-07-21 01:43:02,medication,17,"The invoice was confirmed — duplicate case, no further action."
+164,287,2023-12-19 15:23:24,therapy,89,"The shipment was refunded — duplicate case, no further action."
+165,145,2021-01-23 17:49:08,medication,41,An operator reported a partial issue; the shipment was rescheduled.
+166,288,2020-06-09 12:02:50,surgery,56,The session was approved after an automatic check.
+167,196,2020-03-11 18:43:13,therapy,6,"No response from support, so the transfer was resolved."
+168,13,2022-03-14 10:32:08,therapy,1,"No response from the supplier, so the request was rejected."
+169,255,2022-01-13 22:15:50,surgery,76,The document was rejected following a late review.
+170,42,2021-03-21 19:26:11,therapy,64,The account was resolved after a partial check.
+171,232,2022-07-23 15:46:29,medication,63,The courier reported a duplicate issue; the delivery was completed.
+172,211,2023-12-08 19:58:54,therapy,55,The courier confirmed the details and the transfer was resolved.
+173,228,2022-10-03 12:46:32,therapy,10,The supplier reported a routine issue; the document was refunded.
+174,136,2020-06-08 16:43:32,therapy,36,Support reported a minor issue; the delivery was rescheduled.
+175,246,2021-04-09 19:25:42,medication,99,
+176,260,2022-08-23 21:13:55,therapy,7,The customer confirmed the details and the refund was resolved.
+177,53,2020-08-18 01:19:29,surgery,98,The supplier asked for a change and the document was rejected.
+178,216,2023-09-10 20:09:53,therapy,62,The reviewer confirmed the details and the account was completed.
+179,204,2020-03-24 10:28:00,therapy,1,
+180,56,2021-09-27 07:58:50,surgery,49,"No response from the supplier, so the delivery was closed."
+181,212,2020-10-27 14:02:07,medication,62,The courier reported a late issue; the account was rejected.
+182,240,2022-08-11 08:05:25,surgery,72,Flagged as standard. An operator escalated the report.
+183,208,2020-07-10 19:35:40,medication,23,
+184,112,2021-07-19 12:43:15,therapy,48,Flagged as duplicate. The customer closed the ticket.
+185,134,2020-07-23 15:53:54,therapy,79,
+186,81,2023-07-11 20:54:14,surgery,94,Flagged as manual. The reviewer replaced the account.
+187,203,2023-09-07 20:42:18,therapy,61,"The transfer was resolved — late case, no further action."
+188,196,2021-11-16 11:44:06,medication,48,Flagged as automatic. The team resolved the record.
+189,106,2023-11-29 17:45:49,surgery,4,The transfer was reviewed after a minor check.
+190,93,2021-08-20 12:36:08,medication,34,The ticket was closed following a minor review.
+191,50,2023-07-28 23:23:47,therapy,84,The reviewer asked for a change and the invoice was escalated.
+192,41,2021-09-15 06:51:32,surgery,17,"The payment was refunded — incomplete case, no further action."
+193,294,2020-12-12 21:53:12,medication,4,The courier asked for a change and the order was delayed.
+194,4,2021-03-30 15:42:48,surgery,62,"No response from the courier, so the appointment was updated."
+195,8,2022-11-25 17:59:53,surgery,53,"No response from support, so the ticket was processed."
+196,39,2022-01-07 03:50:17,medication,5,The team confirmed the details and the claim was processed.
+197,75,2020-01-09 14:11:22,therapy,77,The claim was approved after an unusual check.
+198,169,2020-12-08 12:35:24,surgery,75,The account owner asked for a change and the request was closed.
+199,105,2023-04-04 14:25:33,medication,80,The account owner confirmed the details and the booking was delayed.
+200,223,2020-04-26 00:08:28,medication,98,Flagged as incomplete. The reviewer confirmed the transfer.
+201,67,2021-04-12 19:58:15,therapy,36,The record was rejected after a minor check.
+202,202,2022-11-21 11:49:03,surgery,89,The reviewer confirmed the details and the claim was processed.
+203,144,2023-01-09 20:53:07,medication,34,
+204,87,2022-12-16 20:17:33,therapy,88,A late follow-up: the record was resolved.
+205,77,2023-12-14 16:23:31,medication,58,Flagged as repeat. Support refunded the refund.
+206,224,2022-11-18 06:50:02,surgery,43,The team confirmed the details and the booking was approved.
+207,274,2020-11-26 23:56:49,therapy,17,A repeat delivery was replaced the same day.
+208,153,2022-09-08 18:24:34,medication,53,Flagged as incomplete. The team updated the delivery.
+209,297,2023-10-28 17:23:16,surgery,51,A standard follow-up: the claim was completed.
+210,207,2022-10-27 14:27:21,surgery,33,An operator asked for a change and the record was closed.
+211,42,2022-09-04 22:18:30,medication,21,"No response from the customer, so the delivery was approved."
+212,35,2021-09-13 09:01:38,surgery,19,A duplicate follow-up: the payment was updated.
+213,118,2023-09-04 15:18:00,therapy,33,The courier reported a repeat issue; the payment was confirmed.
+214,119,2021-02-13 09:48:13,medication,98,
+215,259,2021-08-14 17:19:16,surgery,86,The ticket was confirmed following an urgent review.
+216,120,2022-01-21 09:11:48,therapy,69,Support asked for a change and the delivery was reopened.
+217,185,2020-12-23 09:11:21,therapy,5,A manual follow-up: the payment was closed.
+218,275,2023-02-13 11:58:56,medication,86,The record was approved after a partial check.
+219,112,2020-05-20 00:11:46,surgery,95,Flagged as manual. The customer cancelled the refund.
+220,153,2022-11-24 18:04:39,medication,71,The team confirmed the details and the session was confirmed.
+221,87,2022-12-13 09:23:08,medication,4,A duplicate follow-up: the document was refunded.
+222,210,2022-05-11 02:58:50,surgery,41,A partial payment was updated the same day.
+223,247,2021-02-19 15:25:38,surgery,97,"The transfer was rejected — automatic case, no further action."
+224,124,2021-07-14 21:50:39,medication,52,Support confirmed the details and the report was refunded.
+225,263,2021-06-06 10:54:21,medication,43,"No response from support, so the session was resolved."
+226,160,2023-10-16 10:21:21,surgery,8,A routine claim was reopened the same day.
+227,158,2021-11-06 10:51:46,medication,34,"No response from the account owner, so the payment was rescheduled."
+228,126,2022-11-03 12:03:21,medication,18,"No response from the reviewer, so the item was replaced."
+229,200,2021-11-29 00:27:43,therapy,43,
+230,131,2022-01-22 19:38:38,medication,38,Support confirmed the details and the invoice was replaced.
+231,158,2023-04-09 11:49:31,surgery,40,"No response from support, so the account was resolved."
+232,286,2020-06-18 13:22:29,medication,28,The account owner confirmed the details and the record was reopened.
+233,180,2022-12-05 16:57:47,medication,100,The team confirmed the details and the record was confirmed.
+234,139,2023-11-20 11:13:40,medication,17,The account owner confirmed the details and the report was processed.
+235,18,2022-01-04 06:00:19,surgery,50,The reviewer reported an unusual issue; the transfer was completed.
+236,191,2021-12-29 23:28:44,medication,25,A minor follow-up: the item was rescheduled.
+237,69,2023-09-17 21:37:22,medication,70,A late follow-up: the ticket was rejected.
+238,296,2021-02-22 21:14:14,therapy,91,
+239,207,2022-02-22 07:33:59,surgery,10,A repeat session was delayed the same day.
+240,134,2021-10-27 13:10:50,surgery,89,Support confirmed the details and the account was approved.
+241,28,2023-03-15 22:37:35,medication,63,
+242,284,2022-03-12 23:04:48,surgery,81,A manual follow-up: the appointment was refunded.
+243,132,2022-02-20 10:26:49,medication,24,
+244,107,2021-08-05 08:58:03,therapy,55,The reviewer asked for a change and the booking was escalated.
+245,192,2021-06-19 13:22:10,medication,74,A partial document was replaced the same day.
+246,140,2022-08-14 03:20:29,therapy,96,The supplier asked for a change and the shipment was rejected.
+247,15,2020-05-12 17:01:22,medication,98,The refund was reviewed following an automatic review.
+248,104,2021-08-17 13:33:36,surgery,76,"The booking was approved — manual case, no further action."
+249,132,2022-12-12 22:09:30,medication,37,The appointment was escalated following an incomplete review.
+250,279,2021-03-05 13:04:48,medication,66,"The claim was reopened — automatic case, no further action."
+251,5,2022-11-02 11:15:44,medication,34,
+252,70,2023-09-19 08:04:50,therapy,72,Flagged as unusual. The team replaced the session.
+253,79,2022-07-19 11:00:01,surgery,62,Flagged as late. The customer reopened the delivery.
+254,93,2021-10-18 08:46:11,surgery,56,A repeat account was reviewed the same day.
+255,192,2023-09-03 09:41:17,medication,98,The request was replaced after an incomplete check.
+256,27,2020-05-01 16:24:27,medication,85,A repeat payment was reopened the same day.
+257,276,2022-11-25 13:51:51,medication,16,"The invoice was updated — late case, no further action."
+258,135,2023-04-06 00:49:06,medication,91,The invoice was reviewed following an incomplete review.
+259,31,2020-07-26 20:02:02,therapy,43,The customer reported a minor issue; the order was closed.
+260,159,2021-06-27 21:36:47,medication,14,The supplier asked for a change and the refund was rejected.
+261,38,2020-07-08 09:35:58,medication,30,Support asked for a change and the order was replaced.
+262,234,2020-06-21 19:46:27,surgery,91,"The request was updated — routine case, no further action."
+263,282,2021-04-07 20:41:40,medication,11,Support confirmed the details and the shipment was completed.
+264,3,2022-03-23 15:50:48,medication,88,Support reported an automatic issue; the transfer was processed.
+265,5,2022-05-13 20:25:07,therapy,50,Support confirmed the details and the report was delayed.
+266,118,2023-03-04 15:16:44,therapy,1,The delivery was resolved following an automatic review.
+267,12,2022-06-11 21:35:27,therapy,16,The supplier confirmed the details and the appointment was completed.
+268,148,2023-06-28 16:02:36,medication,23,The supplier asked for a change and the invoice was escalated.
+269,65,2020-12-23 20:54:31,surgery,75,The supplier asked for a change and the order was refunded.
+270,84,2023-04-27 08:15:35,surgery,14,The shipment was resolved following a late review.
+271,127,2023-01-28 18:10:20,therapy,55,The reviewer asked for a change and the order was reopened.
+272,250,2021-10-09 22:11:03,therapy,7,
+273,44,2022-09-06 09:21:07,therapy,78,An operator reported an incomplete issue; the claim was updated.
+274,216,2020-08-30 22:46:32,medication,1,Flagged as urgent. The customer reopened the report.
+275,258,2021-01-20 22:40:19,medication,17,The order was approved after a repeat check.
+276,34,2020-02-03 21:32:39,medication,5,A routine ticket was processed the same day.
+277,45,2021-08-19 16:04:37,therapy,71,Flagged as urgent. The supplier cancelled the delivery.
+278,48,2022-06-20 11:15:03,medication,48,"The delivery was closed — incomplete case, no further action."
+279,225,2021-11-07 00:10:50,medication,29,The payment was delayed following an unusual review.
+280,192,2021-08-20 21:11:32,therapy,59,The courier reported an incomplete issue; the payment was reviewed.
+281,272,2020-05-24 10:42:56,medication,41,A duplicate record was cancelled the same day.
+282,182,2023-08-01 08:55:25,medication,79,The account owner reported a routine issue; the booking was rescheduled.
+283,111,2020-08-16 20:34:05,therapy,89,A standard follow-up: the appointment was replaced.
+284,95,2023-02-15 04:18:19,medication,28,A partial appointment was escalated the same day.
+285,119,2021-11-08 18:03:30,medication,82,"The refund was reviewed — routine case, no further action."
+286,60,2020-12-20 07:59:43,medication,49,An automatic follow-up: the request was escalated.
+287,242,2020-01-15 08:25:38,therapy,57,"No response from the team, so the report was processed."
+288,273,2022-08-12 07:45:03,surgery,80,An urgent follow-up: the delivery was closed.
+289,224,2020-08-11 20:27:09,surgery,88,The booking was replaced following a repeat review.
+290,17,2022-09-30 17:58:21,surgery,65,Flagged as repeat. The courier resolved the ticket.
+291,220,2023-10-08 21:13:19,medication,47,The team reported a manual issue; the record was rescheduled.
+292,196,2022-08-09 13:28:51,surgery,10,Flagged as repeat. The customer completed the ticket.
+293,172,2020-05-04 11:39:32,medication,37,
+294,289,2021-12-12 09:52:26,medication,52,The customer confirmed the details and the document was rejected.
+295,45,2022-11-01 13:14:49,therapy,52,An operator asked for a change and the record was updated.
+296,188,2021-05-28 19:33:31,medication,78,A partial follow-up: the transfer was processed.
+297,248,2020-04-21 22:06:10,surgery,49,The courier confirmed the details and the invoice was refunded.
+298,296,2023-03-16 22:04:30,medication,64,The item was reopened following a standard review.
+299,67,2021-03-09 09:18:34,medication,97,The customer confirmed the details and the account was resolved.
+300,139,2020-05-04 19:28:20,medication,55,Flagged as incomplete. The supplier completed the session.
+301,57,2021-03-22 16:59:48,surgery,62,The appointment was refunded after a minor check.
+302,35,2021-03-21 19:10:54,medication,71,Flagged as routine. Support rejected the record.
+303,51,2023-07-25 14:50:15,medication,93,Flagged as late. The courier rejected the order.
+304,137,2023-07-12 12:20:28,therapy,42,A late document was refunded the same day.
+305,3,2023-01-30 19:09:45,surgery,32,A standard follow-up: the report was processed.
+306,153,2020-11-02 10:04:18,therapy,71,The reviewer asked for a change and the payment was completed.
+307,187,2023-08-27 13:45:33,surgery,67,Flagged as standard. The reviewer approved the item.
+308,137,2022-12-07 18:42:22,surgery,95,An incomplete follow-up: the item was refunded.
+309,216,2023-06-28 21:08:15,medication,67,The session was resolved after a manual check.
+310,242,2020-10-18 15:47:17,medication,37,The shipment was escalated following a routine review.
+311,106,2023-11-17 13:59:53,surgery,11,"No response from the team, so the shipment was resolved."
+312,251,2021-09-08 13:07:21,surgery,64,The courier reported a duplicate issue; the invoice was cancelled.
+313,279,2021-01-06 06:35:29,therapy,67,The order was confirmed after an incomplete check.
+314,13,2022-02-03 14:24:16,medication,2,An automatic session was cancelled the same day.
+315,252,2020-04-03 16:36:10,medication,57,The invoice was delayed following an urgent review.
+316,131,2023-06-01 12:40:06,medication,69,An operator confirmed the details and the appointment was reviewed.
+317,106,2022-06-16 17:42:57,medication,49,
+318,33,2020-04-01 15:48:35,surgery,71,Support reported a partial issue; the report was approved.
+319,253,2020-07-01 17:47:50,medication,27,The team asked for a change and the transfer was completed.
+320,211,2023-09-22 19:17:14,therapy,97,A late record was processed the same day.
+321,193,2020-06-08 22:30:06,therapy,74,The reviewer asked for a change and the booking was delayed.
+322,202,2022-09-26 14:45:05,therapy,89,The supplier reported an urgent issue; the item was rejected.
+323,32,2021-05-03 11:38:05,surgery,10,The payment was completed following a standard review.
+324,239,2020-07-31 17:35:45,medication,64,A repeat item was closed the same day.
+325,45,2023-06-28 15:56:50,medication,19,"The refund was cancelled — unusual case, no further action."
+326,165,2023-03-28 19:59:37,surgery,37,The team reported a repeat issue; the invoice was updated.
+327,147,2021-10-25 22:54:03,therapy,60,The payment was replaced following a standard review.
+328,151,2023-09-03 13:30:48,surgery,29,The document was processed following a standard review.
+329,100,2020-06-17 13:42:54,medication,57,
+330,17,2020-10-02 20:20:20,therapy,79,Flagged as incomplete. The account owner rejected the transfer.
+331,8,2021-12-16 18:39:35,medication,2,Flagged as automatic. The customer escalated the shipment.
+332,14,2022-12-12 06:16:25,medication,75,The account owner asked for a change and the payment was reopened.
+333,71,2020-07-25 16:52:13,medication,70,The item was approved after a routine check.
+334,263,2022-12-16 17:09:37,medication,36,"No response from the supplier, so the order was rescheduled."
+335,264,2020-01-22 20:41:55,surgery,95,Flagged as routine. Support refunded the refund.
+336,10,2022-11-14 08:41:05,medication,8,
+337,260,2020-07-14 16:47:16,medication,10,The account owner confirmed the details and the payment was rejected.
+338,274,2023-04-14 19:54:16,medication,2,Flagged as unusual. Support rejected the delivery.
+339,228,2023-12-02 20:00:40,medication,76,A repeat document was escalated the same day.
+340,298,2021-08-31 20:47:22,therapy,17,"The ticket was completed — unusual case, no further action."
+341,105,2021-08-20 14:49:57,medication,7,"No response from the reviewer, so the account was delayed."
+342,277,2023-04-05 20:16:58,medication,24,The supplier reported a manual issue; the record was approved.
+343,98,2023-10-19 12:59:50,medication,76,The transfer was refunded after a routine check.
+344,29,2020-02-13 17:52:23,surgery,69,The supplier reported an incomplete issue; the transfer was rejected.
+345,54,2022-11-30 06:01:12,surgery,28,
+346,15,2023-01-07 19:24:38,medication,64,Flagged as unusual. The supplier rejected the delivery.
+347,141,2022-06-29 14:36:25,therapy,26,An operator asked for a change and the appointment was approved.
+348,47,2020-11-12 19:28:07,medication,33,
+349,101,2023-12-22 23:00:29,therapy,63,The team reported a duplicate issue; the invoice was approved.
+350,60,2020-01-22 09:18:04,surgery,39,
+351,25,2022-09-16 00:49:18,medication,24,
+352,111,2023-09-13 15:52:53,surgery,88,A minor invoice was updated the same day.
+353,137,2023-11-20 09:51:10,therapy,79,Flagged as automatic. The reviewer processed the request.
+354,258,2020-02-22 09:11:49,surgery,8,The delivery was escalated following an automatic review.
+355,95,2021-01-10 15:21:43,surgery,100,"No response from the courier, so the transfer was escalated."
+356,247,2021-06-13 07:37:25,surgery,2,The reviewer confirmed the details and the payment was refunded.
+357,195,2022-10-12 13:23:38,therapy,23,"The transfer was replaced — minor case, no further action."
+358,118,2023-02-07 18:03:54,therapy,90,The booking was processed after a late check.
+359,52,2020-06-20 11:30:45,medication,13,"No response from the supplier, so the shipment was escalated."
+360,35,2022-12-25 17:46:08,surgery,52,"The record was updated — automatic case, no further action."
+361,102,2020-10-27 16:04:47,surgery,28,The courier reported a routine issue; the request was delayed.
+362,183,2021-05-09 10:32:55,medication,25,
+363,173,2020-04-20 11:15:58,medication,89,The request was rejected following a minor review.
+364,158,2021-02-28 21:13:28,surgery,1,
+365,168,2021-06-11 10:40:11,medication,93,The team reported a standard issue; the transfer was updated.
+366,184,2021-03-26 09:49:45,medication,92,The request was reopened following a repeat review.
+367,247,2020-09-06 06:09:20,surgery,4,
+368,212,2021-07-25 08:00:43,medication,8,The appointment was cancelled after an automatic check.
+369,149,2022-03-09 20:27:57,medication,88,"The session was reviewed — late case, no further action."
+370,131,2022-07-23 20:40:38,medication,52,Flagged as minor. The account owner refunded the account.
+371,81,2023-02-15 00:27:51,surgery,50,The account was confirmed after a duplicate check.
+372,241,2023-03-12 18:12:11,surgery,38,The invoice was replaced following an automatic review.
+373,20,2021-08-01 10:55:27,medication,56,A duplicate follow-up: the document was closed.
+374,205,2020-06-10 10:08:34,therapy,68,The document was resolved after a minor check.
+375,87,2023-02-19 16:56:24,therapy,1,The customer reported a late issue; the record was escalated.
+376,147,2022-05-28 12:20:40,surgery,31,A minor follow-up: the delivery was delayed.
+377,79,2022-04-12 07:50:42,medication,66,The supplier confirmed the details and the transfer was reviewed.
+378,9,2021-07-25 12:09:49,therapy,53,Flagged as duplicate. The account owner completed the session.
+379,230,2022-06-19 23:21:03,surgery,11,A late follow-up: the shipment was reopened.
+380,72,2022-06-23 19:36:32,therapy,38,The document was delayed following an unusual review.
+381,72,2023-04-05 20:58:02,therapy,53,The courier confirmed the details and the refund was rescheduled.
+382,271,2021-12-25 21:42:28,medication,88,The transfer was updated after a manual check.
+383,106,2023-12-10 19:46:27,surgery,10,Flagged as minor. The account owner approved the session.
+384,180,2023-08-30 10:06:26,medication,88,The item was resolved after a minor check.
+385,39,2020-12-28 17:48:00,surgery,91,A standard follow-up: the report was reopened.
+386,184,2021-04-28 22:40:47,surgery,67,The reviewer reported a standard issue; the account was approved.
+387,233,2022-11-30 12:14:27,medication,75,
+388,224,2022-03-01 07:05:45,surgery,78,The reviewer confirmed the details and the document was reviewed.
+389,89,2023-07-11 13:16:41,surgery,87,An urgent follow-up: the booking was rejected.
+390,47,2022-07-07 11:45:39,medication,61,"No response from the reviewer, so the account was escalated."
+391,115,2020-12-09 12:10:03,therapy,3,The supplier reported a routine issue; the delivery was cancelled.
+392,121,2022-09-23 20:04:37,surgery,79,The transfer was reopened following a routine review.
+393,36,2023-07-14 19:57:42,surgery,93,A routine session was cancelled the same day.
+394,109,2021-03-21 21:48:34,surgery,92,
+395,202,2023-12-06 07:32:15,medication,62,The reviewer reported a routine issue; the invoice was replaced.
+396,13,2021-11-05 20:43:21,medication,75,An urgent invoice was escalated the same day.
+397,76,2021-05-20 09:57:57,therapy,57,
+398,187,2021-01-25 11:45:05,medication,81,"The delivery was rejected — duplicate case, no further action."
+399,210,2020-04-30 07:31:22,surgery,58,The account owner reported an unusual issue; the session was resolved.
+400,179,2022-06-25 18:34:37,medication,96,"No response from the account owner, so the claim was processed."
